@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "Homework1.html",
+    "href": "Homework1.html",
+    "title": "Homework 1: Data Science Intro",
+    "section": "",
+    "text": "What do you think being a data scientist is about?\nWhat differences/similarities do you see between data scientists and statisticians?\nHow do you view yourself in relation to these two areas?\n\nData science involves:\n\nReading and combining data\nCleaning data to prepare it for use\nAnalyzing data\nReporting findings\n\nBoth statisticians and data scientists will combine statistics and programming in their work. However, for a data scientist the programming is primary and the statistics is secondary. I see myself as a statistician first. My statistics knowledge allows me to draw meaningful conclusions from the data I collect at work. That being said, I expect the data science topics covered in this course will improve my tools for performing analysis and communicating results. I do appreciate that all of the software used is open-source."
+  },
+  {
+    "objectID": "Homework1.html#questions",
+    "href": "Homework1.html#questions",
+    "title": "Homework 1: Data Science Intro",
+    "section": "",
+    "text": "What do you think being a data scientist is about?\nWhat differences/similarities do you see between data scientists and statisticians?\nHow do you view yourself in relation to these two areas?\n\nData science involves:\n\nReading and combining data\nCleaning data to prepare it for use\nAnalyzing data\nReporting findings\n\nBoth statisticians and data scientists will combine statistics and programming in their work. However, for a data scientist the programming is primary and the statistics is secondary. I see myself as a statistician first. My statistics knowledge allows me to draw meaningful conclusions from the data I collect at work. That being said, I expect the data science topics covered in this course will improve my tools for performing analysis and communicating results. I do appreciate that all of the software used is open-source."
+  },
+  {
+    "objectID": "Homework1.html#r-code",
+    "href": "Homework1.html#r-code",
+    "title": "Homework 1: Data Science Intro",
+    "section": "R Code",
+    "text": "R Code\nWe create an object y from the Petal Width of the Iris data set\n\ny &lt;- density(iris$Petal.Width)\n\nThe class of y is:\n\nclass(y)\n\n[1] \"density\"\n\n\nThe type of y is:\n\ntypeof(y)\n\n[1] \"list\"\n\n\nThe structure of y is:\n\nstr(y)\n\nList of 8\n $ x         : num [1:512] -0.656 -0.648 -0.64 -0.633 -0.625 ...\n $ y         : num [1:512] 0.00161 0.00178 0.00197 0.00217 0.00239 ...\n $ bw        : num 0.252\n $ n         : int 150\n $ old.coords: logi FALSE\n $ call      : language density.default(x = iris$Petal.Width)\n $ data.name : chr \"iris$Petal.Width\"\n $ has.na    : logi FALSE\n - attr(*, \"class\")= chr \"density\"\n\n\nHere is a plot of y:"
+  }
+]

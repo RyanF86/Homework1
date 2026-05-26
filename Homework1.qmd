@@ -1,0 +1,52 @@
+---
+title: "Homework 1:  Data Science Intro"
+format: html
+editor: visual
+---
+
+## Questions
+
+- What do you think being a data scientist is about?
+- What differences/similarities do you see between data scientists and statisticians?
+- How do you view yourself in relation to these two areas?
+
+Data science involves:
+
+- Reading and combining data
+- Cleaning data to prepare it for use
+- Analyzing data
+- Reporting findings
+
+Both statisticians and data scientists will combine statistics and programming in their work. However, for a data scientist the programming is primary and the statistics is secondary. I see myself as a statistician first. My statistics knowledge allows me to draw meaningful conclusions from the data I collect at work. That being said, I expect the data science topics covered in this course will improve my tools for performing analysis and communicating results. I do appreciate that all of the software used is open-source.
+
+## R Code
+
+We create an object **y** from the Petal Width of the Iris data set
+
+```{r}
+y <- density(iris$Petal.Width)
+```
+
+The class of **y** is:
+
+```{r}
+class(y)
+```
+
+The type of **y** is:
+
+```{r}
+typeof(y)
+```
+
+The structure of **y** is:
+
+```{r}
+str(y)
+```
+
+Here is a plot of **y**:
+```{r}
+#| echo: false
+plot(y)
+```
